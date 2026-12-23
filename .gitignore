@@ -5,4 +5,3 @@ __pycache__/
 *.pyc
 site/pdf/
 site/data/
-src/fonts/UthmanicHafs.woff
