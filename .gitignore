@@ -1,0 +1,8 @@
+.vercel
+.env
+.env.*
+__pycache__/
+*.pyc
+site/pdf/
+site/data/
+src/fonts/UthmanicHafs.woff
